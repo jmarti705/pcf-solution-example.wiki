@@ -11,16 +11,18 @@
 *pac pcf init --namespace <specify your namespace here> --name <Name of the code component> --template <component type>*
 
 Run the following the command to create your component
-> ..\pcf-solution-example> pac pcf init --namespace Sample --name SampleField --template field
+> ..\pcf-solution-example> mkdir SampleComponent
+> ..\pcf-solution-example> cd .\SampleComponent\
+> ..\pcf-solution-example\SampleComponent> pac pcf init --namespace Sample --name SampleField --template field
 
-Navigate to the root folder (this case it is pcf-solution-example)
+Navigate to the root folder (this case it is ..\SampleField)
 Run npm install 
-> ..\pcf-solution-example> npm install
+> ..\pcf-solution-example\SampleComponent\SampleField> npm install
 ![VS Code example](https://github.com/jmarti705/pcf-solution-example/blob/main/img/1.png)
 
 
 
-### 2. Add "Hello World" Content to Component (..\pcf-solution-example\SampleField\index.ts)
+### 2. Add "Hello World" Content to Component (..\pcf-solution-example\SampleComponent\SampleField\index.ts)
 Navigate to the component index.ts file and make the following changes to render "Hello World" text in the component
 
 After the class declaration add properties for **context** and **container** 
@@ -53,11 +55,11 @@ public init(context: ComponentFramework.Context<IInputs>, notifyOutputChanged: (
 ### 3. Build Component 
 
 Run **npm run build** from the component root
-> ..\pcf-solution-example> npm run build
+> ..\pcf-solution-example\SampleComponent> npm run build
 
 Run **npm run build** from the component root
-> ..\pcf-solution-example> npm run build
+> ..\pcf-solution-example\SampleComponent> npm run build
 
 Run **npm start** to test locally 
-> ..\pcf-solution-example> npm start
+> ..\pcf-solution-example\SampleComponent> npm start
 > ![Code image from VS code](https://github.com/jmarti705/pcf-solution-example/blob/main/img/4.png)

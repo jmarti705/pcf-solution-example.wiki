@@ -16,7 +16,7 @@ Run the following the command to create your component
 Navigate to the root folder (this case it is pcf-solution-example)
 Run npm install 
 > ..\pcf-solution-example> npm install
-![Code image from VS code](./img/2.png)
+![VS Code example](https://github.com/jmarti705/pcf-solution-example/blob/main/img/1.png)
 
 
 
@@ -60,4 +60,4 @@ Run **npm run build** from the component root
 
 Run **npm start** to test locally 
 > ..\pcf-solution-example> npm start
-> ![Code image from VS code](./img/4.png)
+> ![Code image from VS code](https://github.com/jmarti705/pcf-solution-example/blob/main/img/4.png)

@@ -14,4 +14,5 @@ In this example I will be using VS code with the terminal on Windows.
 
 ## MS Docs
 
-[Create your first component using Power Apps Component Framework in Microsoft Dataverse - Power Apps](https://learn.microsoft.com/en-us/power-apps/developer/component-framework/implementing-controls-using-typescript)
+*   [Create your first component using Power Apps Component Framework in Microsoft Dataverse - Power Apps](https://learn.microsoft.com/en-us/power-apps/developer/component-framework/implementing-controls-using-typescript)
+*   [Fluent UI - Controls - React - DetailsList](https://developer.microsoft.com/en-us/fluentui#/controls/web/detailslist)

@@ -9,6 +9,7 @@ Prerequisites for Power apps Component Framework (PCF) development
 -node.js
 
 ##Solution Compenents
+
 -[TypeScript Component for PCF](https://github.com/jmarti705/pcf-solution-example/wiki/Power-apps-Component-Framework-(PCF)-development)
 
 ## MS Docs 

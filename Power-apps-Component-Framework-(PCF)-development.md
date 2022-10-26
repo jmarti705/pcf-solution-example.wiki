@@ -1,4 +1,5 @@
-## Steps (refernce https://learn.microsoft.com/en-us/power-apps/developer/component-framework/implementing-controls-using-typescript)
+## Steps 
+reference: ([Create your first component using Power Apps Component Framework in Microsoft Dataverse - Power Apps](https://learn.microsoft.com/en-us/power-apps/developer/component-framework/implementing-controls-using-typescript))
 
 ### 1.Create code component in CLI tool
 

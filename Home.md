@@ -13,5 +13,6 @@ In this example I will be using VS code with the terminal on Windows.
 
     *[TypeScript Component for PCF](https://github.com/jmarti705/pcf-solution-example/wiki/Power-apps-Component-Framework-(PCF)-development)
 
-## MS Docs 
+## MS Docs
+
 [Create your first component using Power Apps Component Framework in Microsoft Dataverse - Power Apps](https://learn.microsoft.com/en-us/power-apps/developer/component-framework/implementing-controls-using-typescript)

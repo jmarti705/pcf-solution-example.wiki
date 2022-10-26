@@ -1,6 +1,3 @@
-## MS Docs 
-[Create your first component using Power Apps Component Framework in Microsoft Dataverse - Power Apps](https://learn.microsoft.com/en-us/power-apps/developer/component-framework/implementing-controls-using-typescript)
-
 ## Steps 
 
 ### 1.Create code component in CLI tool
@@ -66,3 +63,8 @@ Run **npm run build** from the component root
 Run **npm start** to test locally 
 > ..\pcf-solution-example\SampleComponent> npm start
 > ![Code image from VS code](https://github.com/jmarti705/pcf-solution-example/blob/main/img/4.png)
+
+___
+
+## MS Docs 
+[Create your first component using Power Apps Component Framework in Microsoft Dataverse - Power Apps](https://learn.microsoft.com/en-us/power-apps/developer/component-framework/implementing-controls-using-typescript)

@@ -1,4 +1,3 @@
-# pcf-solution-example
 Sample creation of JS component and React components for PCF control to get kickstarted PCF development.
 
 In this example I will be using VS code with the terminal on Windows.

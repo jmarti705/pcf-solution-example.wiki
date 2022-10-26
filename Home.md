@@ -8,9 +8,9 @@ Prerequisites for Power apps Component Framework (PCF) development
 -Developer Command Prompt for VS 2017 or higher 
 -node.js
 
-##Solution Compenents
+##Solution Components
 
--[TypeScript Component for PCF](https://github.com/jmarti705/pcf-solution-example/wiki/Power-apps-Component-Framework-(PCF)-development)
+*[TypeScript Component for PCF](https://github.com/jmarti705/pcf-solution-example/wiki/Power-apps-Component-Framework-(PCF)-development)
 
 ## MS Docs 
 [Create your first component using Power Apps Component Framework in Microsoft Dataverse - Power Apps](https://learn.microsoft.com/en-us/power-apps/developer/component-framework/implementing-controls-using-typescript)

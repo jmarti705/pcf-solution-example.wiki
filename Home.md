@@ -5,13 +5,13 @@ In this example I will be using VS code with the terminal on Windows.
 
 # Prerequisites for Power apps Component Framework (PCF) development
 
-    *Microsoft Power Platform CLI 
-    *Developer Command Prompt for VS 2017 or higher 
-    *node.js
+*   Microsoft Power Platform CLI 
+*   Developer Command Prompt for VS 2017 or higher 
+*   node.js
 
 ## Solution Components
 
-    *[TypeScript Component for PCF](https://github.com/jmarti705/pcf-solution-example/wiki/Power-apps-Component-Framework-(PCF)-development)
+*   [TypeScript Component for PCF](https://github.com/jmarti705/pcf-solution-example/wiki/Power-apps-Component-Framework-(PCF)-development)
 
 ## MS Docs
 

@@ -3,10 +3,11 @@ Sample creation of JS component and React components for PCF control to get kick
 
 In this example I will be using VS code with the terminal on Windows.
 
-Prerequisites for Power apps Component Framework (PCF) development
-+Microsoft Power Platform CLI 
-+Developer Command Prompt for VS 2017 or higher 
-+node.js
+#Prerequisites for Power apps Component Framework (PCF) development
+
+    *Microsoft Power Platform CLI 
+    *Developer Command Prompt for VS 2017 or higher 
+    *node.js
 
 ##Solution Components
 

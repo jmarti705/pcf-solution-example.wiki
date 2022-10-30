@@ -13,8 +13,8 @@ ___
 *pac pcf init --namespace <specify your namespace here> --name <Name of the code component> --template <component type>*
 
 Run the following the command to create your component
-> ..\pcf-solution-example> mkdir SampleComponent
-> ..\pcf-solution-example> cd .\SampleComponent\
+> ..\pcf-solution-example> mkdir SampleComponent <br>
+> ..\pcf-solution-example> cd .\SampleComponent\ <br>
 > ..\pcf-solution-example\SampleComponent> pac pcf init --namespace Sample --name SampleField --template field
 
 Navigate to the root folder (this case it is ..\SampleField)
@@ -22,13 +22,11 @@ Run npm install
 > ..\pcf-solution-example\SampleComponent\SampleField> npm install
 ![VS Code example](https://github.com/jmarti705/pcf-solution-example/blob/main/img/1.png)
 
-
-
 ### 2. Add "Hello World" Content to Component (..\pcf-solution-example\SampleComponent\SampleField\index.ts)
-Navigate to the component index.ts file and make the following changes to render "Hello World" text in the component
+
+Navigate to the component **index.ts** file and make the following changes to render **"Hello World"** text in the component
 
 After the class declaration add properties for **context** and **container** 
-
 
 ```typescript
 export class SampleField implements ComponentFramework.StandardControl<IInputs, IOutputs> {

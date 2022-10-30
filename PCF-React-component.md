@@ -10,7 +10,7 @@ ___
     pac pcf init --namespace --name --template
 
     Run the following the command to create your component
-    >..\pcf-solution-example> mkdir ReactSampleComponent <br>
+    >..\pcf-solution-example> mkdir ReactSampleComponent
     >..\pcf-solution-example> cd .\ReactSampleComponent\
     >..\pcf-solution-example\ReactSampleComponent> pac pcf init --namespace ReactSample --name ReactSampleDataset --template dataset
 
@@ -23,14 +23,14 @@ ___
 
     Navigate to the component root (..\pcf-solution-example\ReactSampleComponent) and install **react, react-dom, office-ui-fabric-react**
     NOTE: Verify versions react 16.8.4 and react-dom 16.8.2
-    >..\pcf-solution-example\ReactSampleComponent> npm install react react-dom office-ui-fabric-react <br>
-    >..\pcf-solution-example\ReactSampleComponent> npm install @types/react --save-dev <br>
+    >..\pcf-solution-example\ReactSampleComponent> npm install react react-dom office-ui-fabric-react
+    >..\pcf-solution-example\ReactSampleComponent> npm install @types/react --save-dev
     >..\pcf-solution-example\ReactSampleComponent> npm install @types/react-dom --save-dev
 
 ### 4. Create List Component from Fabric UI and add Component code
 
-    >..\pcf-solution-example\ReactSampleComponent> mkdir components <br>
-    >..\pcf-solution-example\ReactSampleComponent> cd .\components\ <br>
+    >..\pcf-solution-example\ReactSampleComponent> mkdir components
+    >..\pcf-solution-example\ReactSampleComponent> cd .\components\
     >..\pcf-solution-example\ReactSampleComponent> type nul > detailsListExample.tsx 
 
 ### 5. Add code to DetailsListExample.ts

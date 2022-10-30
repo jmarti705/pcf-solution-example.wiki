@@ -1,4 +1,9 @@
-1. Create code component in CLI tool
+## Steps
+
+___
+
+### 1. Create code component in CLI tool
+
     parameters
     namespace : namespace for your component name : name of your component template : field or dataset (we will be using field type this Sample)
 
@@ -9,23 +14,27 @@
     >..\pcf-solution-example> cd .\ReactSampleComponent\
     >..\pcf-solution-example\ReactSampleComponent> pac pcf init --namespace ReactSample --name ReactSampleDataset --template dataset
 
-2. Navigate to the root folder (this case it is pcf-solution-example) Run npm install
+### 2. Navigate to the root folder (this case it is pcf-solution-example) Run npm install
+
     >..\pcf-solution-example> cd .\ReactSampleDataset\
     >..\pcf-solution-example\ReactSampleDataset> npm install 
 
-3. Install React package from NPM
+### 3. Install React package from NPM
+
     Navigate to the component root (..\pcf-solution-example\ReactSampleComponent) and install **react, react-dom, office-ui-fabric-react**
     NOTE: Verify versions react 16.8.4 and react-dom 16.8.2
     >..\pcf-solution-example\ReactSampleComponent> npm install react react-dom office-ui-fabric-react <br>
     >..\pcf-solution-example\ReactSampleComponent> npm install @types/react --save-dev <br>
     >..\pcf-solution-example\ReactSampleComponent> npm install @types/react-dom --save-dev
 
-4. Create List Component from Fabric UI and add Component code
+### 4. Create List Component from Fabric UI and add Component code
+
     >..\pcf-solution-example\ReactSampleComponent> mkdir components <br>
     >..\pcf-solution-example\ReactSampleComponent> cd .\components\ <br>
     >..\pcf-solution-example\ReactSampleComponent> type nul > detailsListExample.tsx 
 
-5. Add code to DetailsListExample.ts
+### 5. Add code to DetailsListExample.ts
+
 ```typescript
 import * as React from 'react';
 import { DetailsList, DetailsListLayoutMode, MarqueeSelection ,Selection, IColumn, TextField, ITextFieldStyles, Text } from 'office-ui-fabric-react';
@@ -138,7 +147,8 @@ export class DetailsListBasicExample extends React.Component<{}, IDetailsListBas
 
 ```
 
-6. Add import statements to our Component **index.ts** file
+### 6. Add import statements to our Component **index.ts** file
+
     Navigate to ..\pcf-solution-example\ReactSampleComponent\ReactSampleDataset\index.ts and add imports to the top of the file. Also add component properties **context** and **container** after the component declaration
 
     In the **init** method update the **context** and **container** properties and add **ReactDOM.render(...)** to render the component
@@ -189,9 +199,16 @@ export class ReactSampleDataset implements ComponentFramework.StandardControl<II
 ...
 ```
 
-7. Build Component
+### 7. Build Component
+
     Run npm run build from the component root
     >..\pcf-solution-example\ReactSampleComponent> npm run build
 
     Run npm start to test locally
     >..\pcf-solution-example\ReactSampleComponent> npm start Code image from VS code
+
+___
+
+## MS Docs 
+*   [Fluent UI - Controls - React - DetailsList - Basic](https://developer.microsoft.com/en-us/fluentui#/controls/web/detailslist/basic)
+*   [Create your first component using Power Apps Component Framework in Microsoft Dataverse - Power Apps](https://learn.microsoft.com/en-us/power-apps/developer/component-framework/implementing-controls-using-typescript)

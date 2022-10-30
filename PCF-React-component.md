@@ -139,9 +139,9 @@ export class DetailsListBasicExample extends React.Component<{}, IDetailsListBas
 ```
 
 6. Add import statements to our Component **index.ts** file
-    Navigate to ..\pcf-solution-example\ReactSampleComponent\ReactSampleDataset\index.ts and add imports to the top of the file. Also add component properties **container** and **container** after the component declaration
+    Navigate to ..\pcf-solution-example\ReactSampleComponent\ReactSampleDataset\index.ts and add imports to the top of the file. Also add component properties **context** and **container** after the component declaration
 
-    In the **init** method update the **container** and **container** properties and add **ReactDOM.render(...)** to render the component
+    In the **init** method update the **context** and **container** properties and add **ReactDOM.render(...)** to render the component
 
 ```typescript
 import {IInputs, IOutputs} from "./generated/ManifestTypes";

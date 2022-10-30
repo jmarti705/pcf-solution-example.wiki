@@ -139,7 +139,9 @@ export class DetailsListBasicExample extends React.Component<{}, IDetailsListBas
 ```
 
 6. Add import statements to our Component **index.ts** file
-Navigate to ..\pcf-solution-example\ReactSampleComponent\ReactSampleDataset\index.ts and add imports to the top of the file. Also add component properties **container** and **container** after the component declaration
+    Navigate to ..\pcf-solution-example\ReactSampleComponent\ReactSampleDataset\index.ts and add imports to the top of the file. Also add component properties **container** and **container** after the component declaration
+
+    In the **init** method update the **container** and **container** properties and add **ReactDOM.render(...)** to render the component
 
 ```typescript
 import {IInputs, IOutputs} from "./generated/ManifestTypes";
@@ -187,9 +189,9 @@ export class ReactSampleDataset implements ComponentFramework.StandardControl<II
 ...
 ```
 
-6. Build Component
-Run npm run build from the component root
-..\pcf-solution-example\ReactSampleComponent> npm run build
+7. Build Component
+    Run npm run build from the component root
+    >..\pcf-solution-example\ReactSampleComponent> npm run build
 
-Run npm start to test locally
-..\pcf-solution-example\ReactSampleComponent> npm start Code image from VS code
+    Run npm start to test locally
+    >..\pcf-solution-example\ReactSampleComponent> npm start Code image from VS code
